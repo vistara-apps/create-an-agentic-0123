@@ -1,0 +1,136 @@
+.ebay-card {
+  position: relative;
+  width: 200px;
+  margin-right: 40px;
+}
+
+.ebay-card-inner {
+  background: #2d2d2d;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+
+.ebay-logo-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.ebay-icon {
+  width: 64px;
+  height: 64px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  overflow: hidden;
+}
+
+.color-segment {
+  width: 100%;
+  height: 100%;
+}
+
+.color-segment.green {
+  background: #10B981;
+}
+
+.color-segment.yellow {
+  background: #F59E0B;
+}
+
+.color-segment.red {
+  background: #EF4444;
+}
+
+.color-segment.blue {
+  background: #3B82F6;
+}
+
+.phone-icon {
+  position: relative;
+  z-index: 2;
+  color: white;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.ebay-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+}
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: rgba(16, 185, 129, 0.1);
+  border-radius: 20px;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10B981;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.3);
+}
+
+.status-text {
+  font-size: 12px;
+  font-weight: 500;
+  color: #10B981;
+}
+
+.dashed-border {
+  position: absolute;
+  top: 50%;
+  right: -20px;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 2px;
+  background-image: repeating-linear-gradient(
+    to right,
+    #d1d5db 0,
+    #d1d5db 8px,
+    transparent 8px,
+    transparent 16px
+  );
+}
+
+@media (max-width: 968px) {
+  .ebay-card {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+  
+  .dashed-border {
+    top: auto;
+    bottom: -20px;
+    right: 50%;
+    transform: translateX(50%) rotate(90deg);
+    width: 40px;
+    height: 2px;
+  }
+}
